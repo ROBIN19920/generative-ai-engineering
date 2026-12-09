@@ -8,7 +8,7 @@ Video titles, objectives, and types are intentionally unfilled until each playli
 
 | # | Video title | Learning objectives | Type (Theory / Theory + Coding / Code-heavy) | Notes | Implementation link | Status |
 |---:|---|---|---|---|---|---|
-| 01 | _Pending verification_ | _Pending_ | _Pending_ | — | — | Pending |
+| 01 | Introduction to LangChain | Understand LangChain's role in LLM applications, embeddings, semantic retrieval, and orchestration | Theory | [Lecture notes](../theory/langchain/01-introduction-to-langchain.md) | — | Completed documentation / Theory |
 | 02 | _Pending verification_ | _Pending_ | _Pending_ | — | — | Pending |
 | 03 | _Pending verification_ | _Pending_ | _Pending_ | — | — | Pending |
 | 04 | _Pending verification_ | _Pending_ | _Pending_ | — | — | Pending |
