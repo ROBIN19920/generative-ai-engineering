@@ -1,0 +1,7 @@
+[project]
+name = "generative-ai-engineering"
+version = "0.1.0"
+description = "Learning notes, experiments, and portfolio projects in Generative AI engineering."
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = []
