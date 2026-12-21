@@ -1,0 +1,10 @@
+{
+  "title": "Student",
+  "description": "A student record with a name and age.",
+  "type": "object",
+  "properties": {
+    "name": {"type": "string", "description": "Student full name"},
+    "age": {"type": "integer", "description": "Student age in years", "minimum": 0}
+  },
+  "required": ["name", "age"]
+}
